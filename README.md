@@ -57,7 +57,7 @@ To transform traditional campus operations into a connected, smart, and efficien
 
 ## Developed By
 
-**K. Indusri**
+** D K Mounika**
 
 B.Tech – Computer Science and Engineering
 
